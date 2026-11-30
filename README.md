@@ -46,14 +46,6 @@ I'm passionate about analyzing data, discovering meaningful insights, and solvin
 
 ---
 
-## 📈 GitHub Contribution Activity
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mdsahabuddinmondal&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Activity Graph"/>
-</p>
-
----
-
 ## 🤝 Connect With Me
 
 <p align="left">
