@@ -31,7 +31,7 @@ I'm passionate about analyzing data, discovering meaningful insights, and solvin
 
 ---
 
-## 📂 Practice Projects
+## 📂 Projects
 
 - 📊 [Data Analytics Practice Projects](https://github.com/mdsahabuddinmondal/data-analytics-practice-projects) – A collection of hands-on practice projects using Excel, SQL, and Power BI as part of my Data Analytics learning journey.
 
