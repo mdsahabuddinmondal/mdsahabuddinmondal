@@ -1,5 +1,5 @@
 
-# 𐙚 Hey there! 👋 I'm Sahabuddin!
+# 𐙚 Hey there.. I'm Sahabuddin 👋
 
 ## Happy to see you here! ♡
 
