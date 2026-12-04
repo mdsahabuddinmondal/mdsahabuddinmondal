@@ -1,64 +1,52 @@
-# Hello 👋, I'm Sahabuddin
+# Hi, I'm Sahabuddin 👋
 
-### Aspiring Data Analyst | Excel | SQL | Power BI
+### Aspiring Data Analyst | Business Operations Analyst
+**Excel • SQL (PostgreSQL) • Power BI**
 
-I'm passionate about analyzing data, discovering meaningful insights, and solving real-world business problems through data analysis and visualization.
+I turn raw data into clear business insights. I have 1 year 8 months of customer support and operations experience, so I understand how real business processes and customer problems work. Now I am building my data analytics skills to match.
 
-- 🔭 Currently working on **Building my Data Analytics Portfolio**
-- 🌱 Currently learning **Python, Statistics & Advanced SQL**
-- 👯 Open to collaborating on **Beginner-friendly Data Projects**
-- 📫 Reach me at **mdsahabuddinmondal07@gmail.com**
-
----
-
-## 🛠️ Skills & Tools
-
-### Data Analytics & Visualization
-
-<p>
-  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Excel"/>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
-  <img src="https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-</p>
-
-### Currently Learning
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Statistics-6A5ACD?style=for-the-badge" alt="Statistics"/>
-</p>
+📍 West Bengal, India (open to Kolkata, other Indian cities and remote work)
+💼 **Open to opportunities:** Data Analyst, Business Operations Analyst, MIS and Reporting roles
 
 ---
 
-## 📂 Practice Projects
+## 🛠️ Skills
 
-- 📊 [Data Analytics Practice Projects](https://github.com/mdsahabuddinmondal/data-analytics-practice-projects) – A collection of hands-on practice projects using Excel, SQL, and Power BI as part of my Data Analytics learning journey.
+**Using now:**
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
-<!-- Add your project links here -->
-
-<!--
-### 📊 Power BI Sales Analysis
-- Tools: Power BI
-- Description: Sales performance analysis and interactive dashboard.
-- Repository: Add your project link here
--->
-
----
-
-## 🤝 Connect With Me
-
-<p align="left">
-  <a href="https://linkedin.com/in/mdsahabuddinmondal">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/mdsahabuddinmondal">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</p>
+**Currently learning:**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Statistics](https://img.shields.io/badge/Statistics-6A5ACD?style=for-the-badge)
 
 ---
 
-<p align="center">
-  <i>Learning every day. Analyzing data. Creating impact. 🚀</i>
-</p>
+## 📂 Projects
+
+**[Data Analytics Practice Projects](https://github.com/mdsahabuddinmondal/data-analytics-practice-projects)**
+
+- **Excel:** Business Performance Dashboard (Pivot Tables, Pivot Charts, Slicers)
+- **SQL:** Online Bookstore Analysis (PostgreSQL, JOINs, CTEs, Window Functions)
+- **Power BI:** Mobile Sales Analysis Dashboard
+
+Some practice projects follow instructor tutorials, and each project README gives credit to the instructor and the dataset source.
+
+🚧 **Coming next:** independent portfolio projects on customer support and e-commerce analytics.
+
+---
+
+## 🎯 What I'm working on
+- Building independent portfolio projects
+- Learning Python (Pandas, NumPy) and statistics
+- Improving my professional English communication
+
+---
+
+## 📫 Contact
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mdsahabuddinmondal)
+📧 mdsahabuddinmondal07@gmail.com
+
+*Learning every day. Analyzing data. Creating impact.* 🚀
