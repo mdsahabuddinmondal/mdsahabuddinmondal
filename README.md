@@ -41,7 +41,7 @@ I'm passionate about exploring data, uncovering meaningful insights, and turning
 
 I'm learning by doing! Here's where I keep my hands-on practice projects and document my journey into the world of Data Analytics.
 
-📁 **[Data Analytics Practice Projects](https://github.com/mdsahabuddinmondal/data-analytics-practice-projects)** - *A collection of hands-on practice projects using Excel, SQL, and Power BI as part of my Data Analytics learning journey.*
+📁 **[Data Analytics Practice Projects](https://github.com/mdsahabuddinmondal/data-analytics-practice-projects)** - A collection of hands-on practice projects using Excel, SQL, and Power BI as part of my Data Analytics learning journey.
 
 ---
 
